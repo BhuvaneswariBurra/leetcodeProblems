@@ -4,7 +4,9 @@ class Solution:
         nge = {}
         for i in nums2:
             while st and i > st[-1]:
-                nge[st[-1]] = i
+                key = st[-1]
+                val = i
+                nge[key] = val
                 st.pop()
             st.append(i)
         for i in st:
